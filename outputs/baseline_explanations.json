@@ -1,0 +1,82 @@
+[
+  {
+    "row_id": 220,
+    "tree_prediction": "HoReCa",
+    "tree_path": [
+      {
+        "attribute": "Grocery > median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Milk > median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Frozen <= median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      }
+    ],
+    "logistic_prediction": "HoReCa",
+    "logistic_intercept": -2.04772623531378,
+    "logistic_terms": [
+      {
+        "attribute": "Grocery <= median",
+        "contribution": -1.1267217103077776
+      },
+      {
+        "attribute": "Detergents_Paper <= median",
+        "contribution": -1.0819626210339326
+      },
+      {
+        "attribute": "Milk <= median",
+        "contribution": -0.8162723124004226
+      }
+    ]
+  },
+  {
+    "row_id": 334,
+    "tree_prediction": "HoReCa",
+    "tree_path": [
+      {
+        "attribute": "Grocery > median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Milk > median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Frozen <= median",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      }
+    ],
+    "logistic_prediction": "HoReCa",
+    "logistic_intercept": -2.04772623531378,
+    "logistic_terms": [
+      {
+        "attribute": "Grocery <= median",
+        "contribution": -1.1267217103077776
+      },
+      {
+        "attribute": "Detergents_Paper <= median",
+        "contribution": -1.0819626210339326
+      },
+      {
+        "attribute": "Milk <= median",
+        "contribution": -0.8162723124004226
+      }
+    ]
+  }
+]

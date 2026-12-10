@@ -1,0 +1,176 @@
+[
+  {
+    "row_id": 220,
+    "true": "HoReCa",
+    "predicted": "HoReCa",
+    "scores": [
+      0.9903627038002014,
+      0.009637237526476383
+    ],
+    "logits": [
+      6.764708042144775,
+      2.1322715282440186
+    ],
+    "length": 3,
+    "spending": {
+      "Fresh": 14755,
+      "Milk": 899,
+      "Grocery": 1382,
+      "Frozen": 1765,
+      "Detergents_Paper": 56,
+      "Delicassen": 749
+    },
+    "thresholds": {
+      "Fresh": 8105.0,
+      "Milk": 3581.0,
+      "Grocery": 4747.0,
+      "Frozen": 1429.5,
+      "Detergents_Paper": 816.5,
+      "Delicassen": 921.5
+    },
+    "contributions": [
+      {
+        "concept_id": 4,
+        "intent": "Grocery <= 4747.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Grocery <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9877891540527344,
+        "learned": [
+          1.1398242712020874,
+          -0.18468448519706726
+        ],
+        "direct_logits": [
+          1.1259061098098755,
+          -0.18242932856082916
+        ],
+        "margin_drop": 3.1699750423431396
+      },
+      {
+        "concept_id": 8,
+        "intent": "Milk <= 3581.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Milk <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9973256587982178,
+        "learned": [
+          1.0208818912506104,
+          -0.06523456424474716
+        ],
+        "direct_logits": [
+          1.0181517601013184,
+          -0.0650601014494896
+        ],
+        "margin_drop": 2.1150479316711426
+      },
+      {
+        "concept_id": 1,
+        "intent": "Milk <= 3581.0 OR Grocery <= 4747.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Milk <= median",
+          "Grocery <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9432039856910706,
+        "learned": [
+          0.9597586989402771,
+          0.006572474725544453
+        ],
+        "direct_logits": [
+          0.90524822473526,
+          0.006199184339493513
+        ],
+        "margin_drop": 0.8990492820739746
+      }
+    ]
+  },
+  {
+    "row_id": 334,
+    "true": "Retail",
+    "predicted": "HoReCa",
+    "scores": [
+      0.9886415600776672,
+      0.011358420364558697
+    ],
+    "logits": [
+      6.521698951721191,
+      2.055326461791992
+    ],
+    "length": 3,
+    "spending": {
+      "Fresh": 16823,
+      "Milk": 928,
+      "Grocery": 2743,
+      "Frozen": 11559,
+      "Detergents_Paper": 332,
+      "Delicassen": 3486
+    },
+    "thresholds": {
+      "Fresh": 8105.0,
+      "Milk": 3581.0,
+      "Grocery": 4747.0,
+      "Frozen": 1429.5,
+      "Detergents_Paper": 816.5,
+      "Delicassen": 921.5
+    },
+    "contributions": [
+      {
+        "concept_id": 4,
+        "intent": "Grocery <= 4747.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Grocery <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9877891540527344,
+        "learned": [
+          1.1398242712020874,
+          -0.18468448519706726
+        ],
+        "direct_logits": [
+          1.1259061098098755,
+          -0.18242932856082916
+        ],
+        "margin_drop": 3.179687023162842
+      },
+      {
+        "concept_id": 8,
+        "intent": "Milk <= 3581.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Milk <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9973256587982178,
+        "learned": [
+          1.0208818912506104,
+          -0.06523456424474716
+        ],
+        "direct_logits": [
+          1.0181517601013184,
+          -0.0650601014494896
+        ],
+        "margin_drop": 2.1650688648223877
+      },
+      {
+        "concept_id": 1,
+        "intent": "Milk <= 3581.0 OR Grocery <= 4747.0 OR Detergents_Paper <= 816.5",
+        "matches": [
+          "Milk <= median",
+          "Grocery <= median",
+          "Detergents_Paper <= median"
+        ],
+        "activation": 0.9432039856910706,
+        "learned": [
+          0.9597586989402771,
+          0.006572474725544453
+        ],
+        "direct_logits": [
+          0.90524822473526,
+          0.006199184339493513
+        ],
+        "margin_drop": 0.8990483283996582
+      }
+    ]
+  }
+]

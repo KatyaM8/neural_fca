@@ -1,0 +1,199 @@
+[
+  {
+    "row_id": 309,
+    "true": "Retail",
+    "predicted": "Retail",
+    "spending": {
+      "Fresh": 918,
+      "Milk": 20655,
+      "Grocery": 13567,
+      "Frozen": 1465,
+      "Detergents_Paper": 6846,
+      "Delicassen": 806
+    },
+    "region": "Oporto",
+    "active_inputs": [
+      "Fresh ≤ 4801.33",
+      "Milk > 5147.33",
+      "Grocery > 8117.33",
+      "886.67 < Frozen ≤ 2554.33",
+      "Detergents_Paper > 2509.33",
+      "557.00 < Delicassen ≤ 1430.00",
+      "Region = Oporto"
+    ],
+    "bias_gap": 2.084761142730713,
+    "logit_gap": 1.8466777801513672,
+    "probability_Retail": 0.8637365698814392,
+    "concepts": [
+      {
+        "concept": "C1135",
+        "matched": [],
+        "activation": 0.022545956075191498,
+        "contribution_Retail_minus_HoReCa": -0.04500691592693329
+      },
+      {
+        "concept": "C1084",
+        "matched": [],
+        "activation": 0.02261352725327015,
+        "contribution_Retail_minus_HoReCa": -0.03621682524681091
+      },
+      {
+        "concept": "C763",
+        "matched": [],
+        "activation": 0.02834591083228588,
+        "contribution_Retail_minus_HoReCa": -0.029461711645126343
+      },
+      {
+        "concept": "C740",
+        "matched": [],
+        "activation": 0.03498881310224533,
+        "contribution_Retail_minus_HoReCa": -0.048643745481967926
+      },
+      {
+        "concept": "C1090",
+        "matched": [],
+        "activation": 0.029769135639071465,
+        "contribution_Retail_minus_HoReCa": -0.030395474284887314
+      },
+      {
+        "concept": "C632",
+        "matched": [],
+        "activation": 0.035422034561634064,
+        "contribution_Retail_minus_HoReCa": -0.015336175449192524
+      },
+      {
+        "concept": "C1083",
+        "matched": [],
+        "activation": 0.013559897430241108,
+        "contribution_Retail_minus_HoReCa": -0.015066472813487053
+      },
+      {
+        "concept": "C1091",
+        "matched": [
+          "Region = Oporto"
+        ],
+        "activation": 0.025958871468901634,
+        "contribution_Retail_minus_HoReCa": -0.012789469212293625
+      },
+      {
+        "concept": "C1087",
+        "matched": [],
+        "activation": 0.0433458648622036,
+        "contribution_Retail_minus_HoReCa": -0.005088696721941233
+      },
+      {
+        "concept": "C481",
+        "matched": [],
+        "activation": 0.04633023217320442,
+        "contribution_Retail_minus_HoReCa": -7.782036846037954e-05
+      }
+    ]
+  },
+  {
+    "row_id": 281,
+    "true": "Retail",
+    "predicted": "HoReCa",
+    "spending": {
+      "Fresh": 12238,
+      "Milk": 7108,
+      "Grocery": 6235,
+      "Frozen": 1093,
+      "Detergents_Paper": 2328,
+      "Delicassen": 2079
+    },
+    "region": "Other",
+    "active_inputs": [
+      "4801.33 < Fresh ≤ 13185.67",
+      "Milk > 5147.33",
+      "2797.00 < Grocery ≤ 8117.33",
+      "886.67 < Frozen ≤ 2554.33",
+      "386.33 < Detergents_Paper ≤ 2509.33",
+      "Delicassen > 1430.00",
+      "Region = Other"
+    ],
+    "bias_gap": 2.084761142730713,
+    "logit_gap": -0.5920567512512207,
+    "probability_Retail": 0.35616305470466614,
+    "concepts": [
+      {
+        "concept": "C1135",
+        "matched": [
+          "386.33 < Detergents_Paper ≤ 2509.33"
+        ],
+        "activation": 0.7041045427322388,
+        "contribution_Retail_minus_HoReCa": -1.4055546522140503
+      },
+      {
+        "concept": "C1084",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.1053909957408905,
+        "contribution_Retail_minus_HoReCa": -0.1687895506620407
+      },
+      {
+        "concept": "C763",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.29677265882492065,
+        "contribution_Retail_minus_HoReCa": -0.3084547519683838
+      },
+      {
+        "concept": "C740",
+        "matched": [],
+        "activation": 0.03498881310224533,
+        "contribution_Retail_minus_HoReCa": -0.048643745481967926
+      },
+      {
+        "concept": "C1090",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.1819109171628952,
+        "contribution_Retail_minus_HoReCa": -0.18573829531669617
+      },
+      {
+        "concept": "C632",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.2817598581314087,
+        "contribution_Retail_minus_HoReCa": -0.12198956310749054
+      },
+      {
+        "concept": "C1083",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.1875958889722824,
+        "contribution_Retail_minus_HoReCa": -0.20843876898288727
+      },
+      {
+        "concept": "C1091",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.3880660831928253,
+        "contribution_Retail_minus_HoReCa": -0.19119317829608917
+      },
+      {
+        "concept": "C1087",
+        "matched": [
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.3169845938682556,
+        "contribution_Retail_minus_HoReCa": -0.03721320256590843
+      },
+      {
+        "concept": "C481",
+        "matched": [
+          "4801.33 < Fresh ≤ 13185.67",
+          "2797.00 < Grocery ≤ 8117.33"
+        ],
+        "activation": 0.4776812791824341,
+        "contribution_Retail_minus_HoReCa": -0.0008023558184504509
+      }
+    ]
+  }
+]

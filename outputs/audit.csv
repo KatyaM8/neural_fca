@@ -1,0 +1,4 @@
+seed,train,validation,test,predicates,closed_concepts,closed_intents_seconds,covering_edges,validated_candidates
+42,264,88,88,15,465,0.0059489999985089526,1251,413
+17,264,88,88,15,463,0.005774500001280103,1245,420
+2026,264,88,88,15,473,0.005256900003587361,1275,414

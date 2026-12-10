@@ -1,0 +1,128 @@
+[
+  {
+    "source": "concept_4",
+    "target": "concept_1",
+    "initial_probability": 1.0,
+    "learned_weight": 0.8149043321609497
+  },
+  {
+    "source": "concept_8",
+    "target": "concept_1",
+    "initial_probability": 1.0,
+    "learned_weight": 0.7865951657295227
+  },
+  {
+    "source": "attribute_4",
+    "target": "concept_2",
+    "initial_probability": 1.0,
+    "learned_weight": 0.6494612693786621
+  },
+  {
+    "source": "attribute_7",
+    "target": "concept_2",
+    "initial_probability": 1.0,
+    "learned_weight": 0.5266698598861694
+  },
+  {
+    "source": "attribute_12",
+    "target": "concept_2",
+    "initial_probability": 1.0,
+    "learned_weight": 0.23233680427074432
+  },
+  {
+    "source": "attribute_12",
+    "target": "concept_3",
+    "initial_probability": 1.0,
+    "learned_weight": 0.3705049157142639
+  },
+  {
+    "source": "concept_4",
+    "target": "concept_3",
+    "initial_probability": 1.0,
+    "learned_weight": 1.1097829341888428
+  },
+  {
+    "source": "attribute_4",
+    "target": "concept_4",
+    "initial_probability": 1.0,
+    "learned_weight": 1.2156025171279907
+  },
+  {
+    "source": "attribute_8",
+    "target": "concept_4",
+    "initial_probability": 1.0,
+    "learned_weight": 0.718268632888794
+  },
+  {
+    "source": "attribute_1",
+    "target": "concept_5",
+    "initial_probability": 1.0,
+    "learned_weight": 0.43489202857017517
+  },
+  {
+    "source": "concept_4",
+    "target": "concept_5",
+    "initial_probability": 1.0,
+    "learned_weight": 1.0531291961669922
+  },
+  {
+    "source": "attribute_12",
+    "target": "concept_6",
+    "initial_probability": 1.0,
+    "learned_weight": 0.5595584511756897
+  },
+  {
+    "source": "concept_8",
+    "target": "concept_6",
+    "initial_probability": 1.0,
+    "learned_weight": 1.080785870552063
+  },
+  {
+    "source": "attribute_7",
+    "target": "concept_7",
+    "initial_probability": 1.0,
+    "learned_weight": 0.5719666481018066
+  },
+  {
+    "source": "concept_8",
+    "target": "concept_7",
+    "initial_probability": 1.0,
+    "learned_weight": 0.8130024671554565
+  },
+  {
+    "source": "attribute_2",
+    "target": "concept_8",
+    "initial_probability": 1.0,
+    "learned_weight": 1.0425249338150024
+  },
+  {
+    "source": "attribute_8",
+    "target": "concept_8",
+    "initial_probability": 1.0,
+    "learned_weight": 1.218621850013733
+  },
+  {
+    "source": "attribute_13",
+    "target": "concept_9",
+    "initial_probability": 1.0,
+    "learned_weight": 0.2119464874267578
+  },
+  {
+    "source": "concept_4",
+    "target": "concept_9",
+    "initial_probability": 1.0,
+    "learned_weight": 1.0987954139709473
+  },
+  {
+    "source": "attribute_7",
+    "target": "concept_10",
+    "initial_probability": 1.0,
+    "learned_weight": 0.5282816290855408
+  },
+  {
+    "source": "concept_4",
+    "target": "concept_10",
+    "initial_probability": 1.0,
+    "learned_weight": 0.80958491563797
+  }
+]

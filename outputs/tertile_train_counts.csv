@@ -1,0 +1,22 @@
+,train_count
+Fresh_low,88
+Fresh_mid,88
+Fresh_high,88
+Milk_low,88
+Milk_mid,88
+Milk_high,88
+Grocery_low,88
+Grocery_mid,88
+Grocery_high,88
+Frozen_low,88
+Frozen_mid,88
+Frozen_high,88
+Detergents_Paper_low,88
+Detergents_Paper_mid,88
+Detergents_Paper_high,88
+Delicassen_low,88
+Delicassen_mid,88
+Delicassen_high,88
+Region = Lisbon,40
+Region = Oporto,30
+Region = Other,194

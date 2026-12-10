@@ -1,0 +1,77 @@
+[
+  {
+    "index": 0,
+    "name": "Fresh <= median",
+    "expression": "Fresh <= 8600.0"
+  },
+  {
+    "index": 1,
+    "name": "Fresh > median",
+    "expression": "Fresh > 8600.0"
+  },
+  {
+    "index": 2,
+    "name": "Milk <= median",
+    "expression": "Milk <= 3649.5"
+  },
+  {
+    "index": 3,
+    "name": "Milk > median",
+    "expression": "Milk > 3649.5"
+  },
+  {
+    "index": 4,
+    "name": "Grocery <= median",
+    "expression": "Grocery <= 4630.5"
+  },
+  {
+    "index": 5,
+    "name": "Grocery > median",
+    "expression": "Grocery > 4630.5"
+  },
+  {
+    "index": 6,
+    "name": "Frozen <= median",
+    "expression": "Frozen <= 1529.0"
+  },
+  {
+    "index": 7,
+    "name": "Frozen > median",
+    "expression": "Frozen > 1529.0"
+  },
+  {
+    "index": 8,
+    "name": "Detergents_Paper <= median",
+    "expression": "Detergents_Paper <= 761.0"
+  },
+  {
+    "index": 9,
+    "name": "Detergents_Paper > median",
+    "expression": "Detergents_Paper > 761.0"
+  },
+  {
+    "index": 10,
+    "name": "Delicassen <= median",
+    "expression": "Delicassen <= 996.5"
+  },
+  {
+    "index": 11,
+    "name": "Delicassen > median",
+    "expression": "Delicassen > 996.5"
+  },
+  {
+    "index": 12,
+    "name": "Region = Lisbon",
+    "expression": "Region = Lisbon"
+  },
+  {
+    "index": 13,
+    "name": "Region = Oporto",
+    "expression": "Region = Oporto"
+  },
+  {
+    "index": 14,
+    "name": "Region = Other",
+    "expression": "Region = Other"
+  }
+]

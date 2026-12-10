@@ -1,0 +1,16 @@
+,HoReCa,Retail
+Fresh <= median,-0.15222016,0.15222016
+Fresh > median,-0.11582777,0.11582777
+Milk <= median,0.04326445,-0.043264437
+Milk > median,-0.17852238,0.17852236
+Grocery <= median,0.115767695,-0.1157677
+Grocery > median,-0.18163007,0.18163006
+Frozen <= median,-0.15890475,0.15890475
+Frozen > median,-0.1033662,0.10336622
+Detergents_Paper <= median,0.052932236,-0.052932225
+Detergents_Paper > median,-0.16750035,0.16750035
+Delicassen <= median,-0.14344454,0.14344457
+Delicassen > median,-0.13388014,0.13388014
+Region = Lisbon,-0.1447246,0.1447246
+Region = Oporto,-0.1859002,0.1859002
+Region = Other,-0.12643294,0.1264329

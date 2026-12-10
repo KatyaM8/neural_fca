@@ -1,0 +1,13 @@
+{
+  "shape": [
+    440,
+    8
+  ],
+  "missing": 0,
+  "exact_duplicate_rows": 0,
+  "class_counts": {
+    "1": 298,
+    "2": 142
+  },
+  "sha256": "c3d018c643565b85cee733c4a2ac76dd76e080e857cb23f0ccfcc2e15a6c17ef"
+}

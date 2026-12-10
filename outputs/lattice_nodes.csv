@@ -1,0 +1,466 @@
+concept_id,level,intent,extent_count,selected
+0,1,Fresh <= median,132,False
+1,1,Fresh > median,132,False
+2,1,Milk <= median,132,False
+3,1,Milk > median,132,False
+4,1,Grocery <= median,132,False
+5,1,Grocery > median,132,False
+6,1,Frozen <= median,132,False
+7,1,Frozen > median,132,False
+8,1,Detergents_Paper <= median,132,False
+9,1,Detergents_Paper > median,132,False
+10,1,Delicassen <= median,132,False
+11,1,Delicassen > median,132,False
+12,1,Region = Lisbon,40,False
+13,1,Region = Oporto,30,False
+14,1,Region = Other,194,False
+15,2,Fresh <= median OR Milk <= median,204,False
+16,2,Fresh <= median OR Milk > median,192,False
+17,2,Fresh <= median OR Grocery <= median,206,False
+18,2,Fresh <= median OR Grocery > median,190,False
+19,2,Fresh <= median OR Frozen <= median,183,False
+20,2,Fresh <= median OR Frozen > median,213,False
+21,2,Fresh <= median OR Detergents_Paper <= median,212,False
+22,2,Fresh <= median OR Detergents_Paper > median,184,False
+23,2,Fresh <= median OR Delicassen <= median,189,False
+24,2,Fresh <= median OR Delicassen > median,207,False
+25,2,Fresh <= median OR Region = Lisbon,149,False
+26,2,Fresh <= median OR Region = Oporto,145,False
+27,2,Fresh <= median OR Region = Other,234,False
+28,2,Fresh > median OR Milk <= median,192,False
+29,2,Fresh > median OR Milk > median,204,False
+30,2,Fresh > median OR Grocery <= median,190,False
+31,2,Fresh > median OR Grocery > median,206,False
+32,2,Fresh > median OR Frozen <= median,213,False
+33,2,Fresh > median OR Frozen > median,183,False
+34,2,Fresh > median OR Detergents_Paper <= median,184,False
+35,2,Fresh > median OR Detergents_Paper > median,212,False
+36,2,Fresh > median OR Delicassen <= median,207,False
+37,2,Fresh > median OR Delicassen > median,189,False
+38,2,Fresh > median OR Region = Lisbon,155,False
+39,2,Fresh > median OR Region = Oporto,149,False
+40,2,Fresh > median OR Region = Other,224,False
+41,2,Milk <= median OR Grocery <= median,153,False
+42,2,Milk <= median OR Grocery > median,243,False
+43,2,Milk <= median OR Frozen <= median,203,False
+44,2,Milk <= median OR Frozen > median,193,False
+45,2,Milk <= median OR Detergents_Paper <= median,160,True
+46,2,Milk <= median OR Detergents_Paper > median,236,False
+47,2,Milk <= median OR Delicassen <= median,178,False
+48,2,Milk <= median OR Delicassen > median,218,False
+49,2,Milk <= median OR Region = Lisbon,153,False
+50,2,Milk <= median OR Region = Oporto,145,False
+51,2,Milk <= median OR Region = Other,230,False
+52,2,Milk > median OR Grocery <= median,243,False
+53,2,Milk > median OR Grocery > median,153,False
+54,2,Milk > median OR Frozen <= median,193,False
+55,2,Milk > median OR Frozen > median,203,False
+56,2,Milk > median OR Detergents_Paper <= median,236,False
+57,2,Milk > median OR Detergents_Paper > median,160,False
+58,2,Milk > median OR Delicassen <= median,218,False
+59,2,Milk > median OR Delicassen > median,178,False
+60,2,Milk > median OR Region = Lisbon,151,False
+61,2,Milk > median OR Region = Oporto,149,False
+62,2,Milk > median OR Region = Other,228,False
+63,2,Grocery <= median OR Frozen <= median,209,False
+64,2,Grocery <= median OR Frozen > median,187,False
+65,2,Grocery <= median OR Detergents_Paper <= median,156,True
+66,2,Grocery <= median OR Detergents_Paper > median,240,False
+67,2,Grocery <= median OR Delicassen <= median,181,False
+68,2,Grocery <= median OR Delicassen > median,215,False
+69,2,Grocery <= median OR Region = Lisbon,153,False
+70,2,Grocery <= median OR Region = Oporto,151,False
+71,2,Grocery <= median OR Region = Other,224,False
+72,2,Grocery > median OR Frozen <= median,187,False
+73,2,Grocery > median OR Frozen > median,209,False
+74,2,Grocery > median OR Detergents_Paper <= median,240,False
+75,2,Grocery > median OR Detergents_Paper > median,156,False
+76,2,Grocery > median OR Delicassen <= median,215,False
+77,2,Grocery > median OR Delicassen > median,181,False
+78,2,Grocery > median OR Region = Lisbon,151,False
+79,2,Grocery > median OR Region = Oporto,143,False
+80,2,Grocery > median OR Region = Other,234,False
+81,2,Frozen <= median OR Detergents_Paper <= median,213,False
+82,2,Frozen <= median OR Detergents_Paper > median,183,False
+83,2,Frozen <= median OR Delicassen <= median,190,False
+84,2,Frozen <= median OR Delicassen > median,206,False
+85,2,Frozen <= median OR Region = Lisbon,157,False
+86,2,Frozen <= median OR Region = Oporto,143,False
+87,2,Frozen <= median OR Region = Other,228,False
+88,2,Frozen > median OR Detergents_Paper <= median,183,False
+89,2,Frozen > median OR Detergents_Paper > median,213,False
+90,2,Frozen > median OR Delicassen <= median,206,False
+91,2,Frozen > median OR Delicassen > median,190,False
+92,2,Frozen > median OR Region = Lisbon,147,False
+93,2,Frozen > median OR Region = Oporto,151,False
+94,2,Frozen > median OR Region = Other,230,False
+95,2,Detergents_Paper <= median OR Delicassen <= median,185,False
+96,2,Detergents_Paper <= median OR Delicassen > median,211,False
+97,2,Detergents_Paper <= median OR Region = Lisbon,150,False
+98,2,Detergents_Paper <= median OR Region = Oporto,148,False
+99,2,Detergents_Paper <= median OR Region = Other,230,False
+100,2,Detergents_Paper > median OR Delicassen <= median,211,False
+101,2,Detergents_Paper > median OR Delicassen > median,185,False
+102,2,Detergents_Paper > median OR Region = Lisbon,154,False
+103,2,Detergents_Paper > median OR Region = Oporto,146,False
+104,2,Detergents_Paper > median OR Region = Other,228,False
+105,2,Delicassen <= median OR Region = Lisbon,151,False
+106,2,Delicassen <= median OR Region = Oporto,145,False
+107,2,Delicassen <= median OR Region = Other,232,False
+108,2,Delicassen > median OR Region = Lisbon,153,False
+109,2,Delicassen > median OR Region = Oporto,149,False
+110,2,Delicassen > median OR Region = Other,226,False
+111,2,Region = Lisbon OR Region = Oporto,70,False
+112,2,Region = Lisbon OR Region = Other,234,False
+113,2,Region = Oporto OR Region = Other,224,False
+114,3,Fresh <= median OR Milk <= median OR Grocery <= median,217,False
+115,3,Fresh <= median OR Milk <= median OR Frozen <= median,229,False
+116,3,Fresh <= median OR Milk <= median OR Frozen > median,239,False
+117,3,Fresh <= median OR Milk <= median OR Detergents_Paper <= median,225,False
+118,3,Fresh <= median OR Milk <= median OR Delicassen <= median,218,False
+119,3,Fresh <= median OR Milk <= median OR Region = Lisbon,210,False
+120,3,Fresh <= median OR Milk <= median OR Region = Oporto,208,False
+121,3,Fresh <= median OR Milk <= median OR Region = Other,254,False
+122,3,Fresh <= median OR Milk > median OR Grocery <= median,253,False
+123,3,Fresh <= median OR Milk > median OR Grocery > median,203,False
+124,3,Fresh <= median OR Milk > median OR Frozen <= median,218,False
+125,3,Fresh <= median OR Milk > median OR Frozen > median,238,False
+126,3,Fresh <= median OR Milk > median OR Detergents_Paper <= median,251,False
+127,3,Fresh <= median OR Milk > median OR Detergents_Paper > median,205,False
+128,3,Fresh <= median OR Milk > median OR Delicassen <= median,235,False
+129,3,Fresh <= median OR Milk > median OR Delicassen > median,221,False
+130,3,Fresh <= median OR Milk > median OR Region = Lisbon,203,False
+131,3,Fresh <= median OR Milk > median OR Region = Oporto,201,False
+132,3,Fresh <= median OR Milk > median OR Region = Other,244,False
+133,3,Fresh <= median OR Grocery <= median OR Frozen <= median,232,False
+134,3,Fresh <= median OR Grocery <= median OR Frozen > median,238,False
+135,3,Fresh <= median OR Grocery <= median OR Detergents_Paper <= median,225,False
+136,3,Fresh <= median OR Grocery <= median OR Detergents_Paper > median,245,False
+137,3,Fresh <= median OR Grocery <= median OR Delicassen <= median,221,False
+138,3,Fresh <= median OR Grocery <= median OR Delicassen > median,249,False
+139,3,Fresh <= median OR Grocery <= median OR Region = Lisbon,213,False
+140,3,Fresh <= median OR Grocery <= median OR Region = Oporto,214,False
+141,3,Fresh <= median OR Grocery <= median OR Region = Other,249,False
+142,3,Fresh <= median OR Grocery > median OR Frozen <= median,215,False
+143,3,Fresh <= median OR Grocery > median OR Frozen > median,239,False
+144,3,Fresh <= median OR Grocery > median OR Detergents_Paper <= median,251,False
+145,3,Fresh <= median OR Grocery > median OR Detergents_Paper > median,203,False
+146,3,Fresh <= median OR Grocery > median OR Delicassen <= median,232,False
+147,3,Fresh <= median OR Grocery > median OR Delicassen > median,222,False
+148,3,Fresh <= median OR Grocery > median OR Region = Lisbon,200,False
+149,3,Fresh <= median OR Grocery > median OR Region = Oporto,195,False
+150,3,Fresh <= median OR Grocery > median OR Region = Other,249,False
+151,3,Fresh <= median OR Frozen <= median OR Detergents_Paper <= median,241,False
+152,3,Fresh <= median OR Frozen <= median OR Detergents_Paper > median,206,False
+153,3,Fresh <= median OR Frozen <= median OR Delicassen <= median,214,False
+154,3,Fresh <= median OR Frozen <= median OR Delicassen > median,233,False
+155,3,Fresh <= median OR Frozen <= median OR Region = Lisbon,196,False
+156,3,Fresh <= median OR Frozen <= median OR Region = Oporto,189,False
+157,3,Fresh <= median OR Frozen <= median OR Region = Other,245,False
+158,3,Fresh <= median OR Frozen > median OR Detergents_Paper > median,242,False
+159,3,Fresh <= median OR Frozen > median OR Delicassen > median,238,False
+160,3,Fresh <= median OR Frozen > median OR Region = Lisbon,217,False
+161,3,Fresh <= median OR Frozen > median OR Region = Oporto,220,False
+162,3,Fresh <= median OR Frozen > median OR Region = Other,253,False
+163,3,Fresh <= median OR Detergents_Paper <= median OR Delicassen <= median,227,False
+164,3,Fresh <= median OR Detergents_Paper <= median OR Delicassen > median,249,False
+165,3,Fresh <= median OR Detergents_Paper <= median OR Region = Lisbon,215,False
+166,3,Fresh <= median OR Detergents_Paper <= median OR Region = Oporto,218,False
+167,3,Fresh <= median OR Detergents_Paper <= median OR Region = Other,255,False
+168,3,Fresh <= median OR Detergents_Paper > median OR Delicassen <= median,226,False
+169,3,Fresh <= median OR Detergents_Paper > median OR Delicassen > median,222,False
+170,3,Fresh <= median OR Detergents_Paper > median OR Region = Lisbon,198,False
+171,3,Fresh <= median OR Detergents_Paper > median OR Region = Oporto,191,False
+172,3,Fresh <= median OR Detergents_Paper > median OR Region = Other,243,False
+173,3,Fresh <= median OR Delicassen <= median OR Region = Lisbon,198,False
+174,3,Fresh <= median OR Delicassen <= median OR Region = Oporto,196,False
+175,3,Fresh <= median OR Delicassen <= median OR Region = Other,248,False
+176,3,Fresh <= median OR Delicassen > median OR Region = Lisbon,215,False
+177,3,Fresh <= median OR Delicassen > median OR Region = Oporto,213,False
+178,3,Fresh <= median OR Delicassen > median OR Region = Other,250,False
+179,3,Fresh <= median OR Region = Lisbon OR Region = Oporto,162,False
+180,3,Fresh <= median OR Region = Lisbon OR Region = Other,251,False
+181,3,Fresh <= median OR Region = Oporto OR Region = Other,247,False
+182,3,Fresh > median OR Milk <= median OR Grocery <= median,200,False
+183,3,Fresh > median OR Milk <= median OR Grocery > median,256,False
+184,3,Fresh > median OR Milk <= median OR Frozen <= median,238,False
+185,3,Fresh > median OR Milk <= median OR Frozen > median,218,False
+186,3,Fresh > median OR Milk <= median OR Detergents_Paper <= median,199,False
+187,3,Fresh > median OR Milk <= median OR Delicassen <= median,224,False
+188,3,Fresh > median OR Milk <= median OR Delicassen > median,232,False
+189,3,Fresh > median OR Milk <= median OR Region = Lisbon,207,False
+190,3,Fresh > median OR Milk <= median OR Region = Oporto,201,False
+191,3,Fresh > median OR Milk <= median OR Region = Other,240,False
+192,3,Fresh > median OR Milk > median OR Grocery <= median,254,False
+193,3,Fresh > median OR Milk > median OR Grocery > median,214,False
+194,3,Fresh > median OR Milk > median OR Frozen <= median,239,False
+195,3,Fresh > median OR Milk > median OR Frozen > median,229,False
+196,3,Fresh > median OR Milk > median OR Detergents_Paper > median,219,False
+197,3,Fresh > median OR Milk > median OR Delicassen <= median,247,False
+198,3,Fresh > median OR Milk > median OR Delicassen > median,221,False
+199,3,Fresh > median OR Milk > median OR Region = Lisbon,212,False
+200,3,Fresh > median OR Milk > median OR Region = Oporto,212,False
+201,3,Fresh > median OR Milk > median OR Region = Other,248,False
+202,3,Fresh > median OR Grocery <= median OR Frozen <= median,241,False
+203,3,Fresh > median OR Grocery <= median OR Frozen > median,213,False
+204,3,Fresh > median OR Grocery <= median OR Detergents_Paper <= median,195,True
+205,3,Fresh > median OR Grocery <= median OR Detergents_Paper > median,259,False
+206,3,Fresh > median OR Grocery <= median OR Delicassen <= median,224,False
+207,3,Fresh > median OR Grocery <= median OR Delicassen > median,230,False
+208,3,Fresh > median OR Grocery <= median OR Region = Lisbon,204,False
+209,3,Fresh > median OR Grocery <= median OR Region = Oporto,201,False
+210,3,Fresh > median OR Grocery <= median OR Region = Other,239,False
+211,3,Fresh > median OR Grocery > median OR Frozen <= median,236,False
+212,3,Fresh > median OR Grocery > median OR Frozen > median,234,False
+213,3,Fresh > median OR Grocery > median OR Detergents_Paper > median,217,False
+214,3,Fresh > median OR Grocery > median OR Delicassen <= median,247,False
+215,3,Fresh > median OR Grocery > median OR Delicassen > median,223,False
+216,3,Fresh > median OR Grocery > median OR Region = Lisbon,215,False
+217,3,Fresh > median OR Grocery > median OR Region = Oporto,212,False
+218,3,Fresh > median OR Grocery > median OR Region = Other,249,False
+219,3,Fresh > median OR Frozen <= median OR Detergents_Paper <= median,236,False
+220,3,Fresh > median OR Frozen <= median OR Detergents_Paper > median,241,False
+221,3,Fresh > median OR Frozen <= median OR Delicassen <= median,240,False
+222,3,Fresh > median OR Frozen <= median OR Delicassen > median,237,False
+223,3,Fresh > median OR Frozen <= median OR Region = Lisbon,225,False
+224,3,Fresh > median OR Frozen <= median OR Region = Oporto,218,False
+225,3,Fresh > median OR Frozen <= median OR Region = Other,247,False
+226,3,Fresh > median OR Frozen > median OR Detergents_Paper <= median,212,False
+227,3,Fresh > median OR Frozen > median OR Detergents_Paper > median,235,False
+228,3,Fresh > median OR Frozen > median OR Delicassen <= median,231,False
+229,3,Fresh > median OR Frozen > median OR Delicassen > median,216,False
+230,3,Fresh > median OR Frozen > median OR Region = Lisbon,194,False
+231,3,Fresh > median OR Frozen > median OR Region = Oporto,195,False
+232,3,Fresh > median OR Frozen > median OR Region = Other,241,False
+233,3,Fresh > median OR Detergents_Paper <= median OR Delicassen <= median,222,False
+234,3,Fresh > median OR Detergents_Paper <= median OR Delicassen > median,226,False
+235,3,Fresh > median OR Detergents_Paper <= median OR Region = Lisbon,199,False
+236,3,Fresh > median OR Detergents_Paper <= median OR Region = Oporto,194,False
+237,3,Fresh > median OR Detergents_Paper <= median OR Region = Other,239,False
+238,3,Fresh > median OR Detergents_Paper > median OR Delicassen <= median,249,False
+239,3,Fresh > median OR Detergents_Paper > median OR Delicassen > median,227,False
+240,3,Fresh > median OR Detergents_Paper > median OR Region = Lisbon,220,False
+241,3,Fresh > median OR Detergents_Paper > median OR Region = Oporto,219,False
+242,3,Fresh > median OR Detergents_Paper > median OR Region = Other,249,False
+243,3,Fresh > median OR Delicassen <= median OR Region = Lisbon,217,False
+244,3,Fresh > median OR Delicassen <= median OR Region = Oporto,213,False
+245,3,Fresh > median OR Delicassen <= median OR Region = Other,248,False
+246,3,Fresh > median OR Delicassen > median OR Region = Lisbon,202,False
+247,3,Fresh > median OR Delicassen > median OR Region = Oporto,200,False
+248,3,Fresh > median OR Delicassen > median OR Region = Other,240,False
+249,3,Fresh > median OR Region = Lisbon OR Region = Oporto,172,False
+250,3,Fresh > median OR Region = Lisbon OR Region = Other,247,False
+251,3,Fresh > median OR Region = Oporto OR Region = Other,241,False
+252,3,Milk <= median OR Grocery <= median OR Frozen <= median,217,False
+253,3,Milk <= median OR Grocery <= median OR Frozen > median,200,False
+254,3,Milk <= median OR Grocery <= median OR Detergents_Paper <= median,169,True
+255,3,Milk <= median OR Grocery <= median OR Delicassen <= median,188,False
+256,3,Milk <= median OR Grocery <= median OR Delicassen > median,229,False
+257,3,Milk <= median OR Grocery <= median OR Region = Lisbon,171,False
+258,3,Milk <= median OR Grocery <= median OR Region = Oporto,165,False
+259,3,Milk <= median OR Grocery <= median OR Region = Other,234,False
+260,3,Milk <= median OR Grocery > median OR Detergents_Paper > median,252,False
+261,3,Milk <= median OR Grocery > median OR Delicassen > median,253,False
+262,3,Milk <= median OR Grocery > median OR Region = Lisbon,246,False
+263,3,Milk <= median OR Grocery > median OR Region = Oporto,244,False
+264,3,Milk <= median OR Grocery > median OR Region = Other,260,False
+265,3,Milk <= median OR Frozen <= median OR Detergents_Paper <= median,221,False
+266,3,Milk <= median OR Frozen <= median OR Delicassen <= median,220,False
+267,3,Milk <= median OR Frozen <= median OR Region = Lisbon,215,False
+268,3,Milk <= median OR Frozen <= median OR Region = Oporto,205,False
+269,3,Milk <= median OR Frozen <= median OR Region = Other,250,False
+270,3,Milk <= median OR Frozen > median OR Detergents_Paper <= median,203,True
+271,3,Milk <= median OR Frozen > median OR Detergents_Paper > median,254,False
+272,3,Milk <= median OR Frozen > median OR Delicassen <= median,222,False
+273,3,Milk <= median OR Frozen > median OR Delicassen > median,235,False
+274,3,Milk <= median OR Frozen > median OR Region = Lisbon,202,False
+275,3,Milk <= median OR Frozen > median OR Region = Oporto,204,False
+276,3,Milk <= median OR Frozen > median OR Region = Other,244,False
+277,3,Milk <= median OR Detergents_Paper <= median OR Delicassen <= median,194,False
+278,3,Milk <= median OR Detergents_Paper <= median OR Delicassen > median,230,False
+279,3,Milk <= median OR Detergents_Paper <= median OR Region = Lisbon,177,True
+280,3,Milk <= median OR Detergents_Paper <= median OR Region = Oporto,172,False
+281,3,Milk <= median OR Detergents_Paper <= median OR Region = Other,235,False
+282,3,Milk <= median OR Detergents_Paper > median OR Delicassen > median,252,False
+283,3,Milk <= median OR Detergents_Paper > median OR Region = Lisbon,240,False
+284,3,Milk <= median OR Detergents_Paper > median OR Region = Oporto,237,False
+285,3,Milk <= median OR Detergents_Paper > median OR Region = Other,259,False
+286,3,Milk <= median OR Delicassen <= median OR Region = Lisbon,189,False
+287,3,Milk <= median OR Delicassen <= median OR Region = Oporto,185,False
+288,3,Milk <= median OR Delicassen <= median OR Region = Other,246,False
+289,3,Milk <= median OR Delicassen > median OR Region = Lisbon,228,False
+290,3,Milk <= median OR Delicassen > median OR Region = Oporto,224,False
+291,3,Milk <= median OR Delicassen > median OR Region = Other,248,False
+292,3,Milk <= median OR Region = Lisbon OR Region = Oporto,166,False
+293,3,Milk <= median OR Region = Lisbon OR Region = Other,251,False
+294,3,Milk <= median OR Region = Oporto OR Region = Other,243,False
+295,3,Milk > median OR Grocery <= median OR Frozen <= median,256,False
+296,3,Milk > median OR Grocery <= median OR Detergents_Paper > median,256,False
+297,3,Milk > median OR Grocery <= median OR Delicassen <= median,257,False
+298,3,Milk > median OR Grocery <= median OR Delicassen > median,250,False
+299,3,Milk > median OR Grocery <= median OR Region = Lisbon,246,False
+300,3,Milk > median OR Grocery <= median OR Region = Oporto,250,False
+301,3,Milk > median OR Grocery <= median OR Region = Other,254,False
+302,3,Milk > median OR Grocery > median OR Frozen <= median,201,False
+303,3,Milk > median OR Grocery > median OR Frozen > median,216,False
+304,3,Milk > median OR Grocery > median OR Detergents_Paper <= median,249,False
+305,3,Milk > median OR Grocery > median OR Detergents_Paper > median,168,False
+306,3,Milk > median OR Grocery > median OR Delicassen <= median,225,False
+307,3,Milk > median OR Grocery > median OR Delicassen > median,192,False
+308,3,Milk > median OR Grocery > median OR Region = Lisbon,169,False
+309,3,Milk > median OR Grocery > median OR Region = Oporto,163,False
+310,3,Milk > median OR Grocery > median OR Region = Other,238,False
+311,3,Milk > median OR Frozen <= median OR Detergents_Paper <= median,256,False
+312,3,Milk > median OR Frozen <= median OR Detergents_Paper > median,201,False
+313,3,Milk > median OR Frozen <= median OR Delicassen <= median,234,False
+314,3,Milk > median OR Frozen <= median OR Delicassen > median,223,False
+315,3,Milk > median OR Frozen <= median OR Region = Lisbon,206,False
+316,3,Milk > median OR Frozen <= median OR Region = Oporto,202,False
+317,3,Milk > median OR Frozen <= median OR Region = Other,242,False
+318,3,Milk > median OR Frozen > median OR Detergents_Paper > median,223,False
+319,3,Milk > median OR Frozen > median OR Delicassen <= median,248,False
+320,3,Milk > median OR Frozen > median OR Delicassen > median,219,False
+321,3,Milk > median OR Frozen > median OR Region = Lisbon,209,False
+322,3,Milk > median OR Frozen > median OR Region = Oporto,211,False
+323,3,Milk > median OR Frozen > median OR Region = Other,250,False
+324,3,Milk > median OR Detergents_Paper <= median OR Delicassen <= median,255,False
+325,3,Milk > median OR Detergents_Paper <= median OR Region = Lisbon,237,False
+326,3,Milk > median OR Detergents_Paper <= median OR Region = Oporto,240,False
+327,3,Milk > median OR Detergents_Paper <= median OR Region = Other,259,False
+328,3,Milk > median OR Detergents_Paper > median OR Delicassen <= median,227,False
+329,3,Milk > median OR Detergents_Paper > median OR Delicassen > median,197,False
+330,3,Milk > median OR Detergents_Paper > median OR Region = Lisbon,178,False
+331,3,Milk > median OR Detergents_Paper > median OR Region = Oporto,173,False
+332,3,Milk > median OR Detergents_Paper > median OR Region = Other,233,False
+333,3,Milk > median OR Delicassen <= median OR Region = Lisbon,226,False
+334,3,Milk > median OR Delicassen <= median OR Region = Oporto,224,False
+335,3,Milk > median OR Delicassen <= median OR Region = Other,250,False
+336,3,Milk > median OR Delicassen > median OR Region = Lisbon,189,False
+337,3,Milk > median OR Delicassen > median OR Region = Oporto,189,False
+338,3,Milk > median OR Delicassen > median OR Region = Other,242,False
+339,3,Milk > median OR Region = Lisbon OR Region = Oporto,168,False
+340,3,Milk > median OR Region = Lisbon OR Region = Other,247,False
+341,3,Milk > median OR Region = Oporto OR Region = Other,245,False
+342,3,Grocery <= median OR Frozen <= median OR Detergents_Paper <= median,226,False
+343,3,Grocery <= median OR Frozen <= median OR Detergents_Paper > median,247,False
+344,3,Grocery <= median OR Frozen <= median OR Delicassen <= median,222,False
+345,3,Grocery <= median OR Frozen <= median OR Delicassen > median,251,False
+346,3,Grocery <= median OR Frozen <= median OR Region = Lisbon,221,False
+347,3,Grocery <= median OR Frozen <= median OR Region = Oporto,214,False
+348,3,Grocery <= median OR Frozen <= median OR Region = Other,247,False
+349,3,Grocery <= median OR Frozen > median OR Detergents_Paper <= median,194,False
+350,3,Grocery <= median OR Frozen > median OR Detergents_Paper > median,257,False
+351,3,Grocery <= median OR Frozen > median OR Delicassen <= median,223,False
+352,3,Grocery <= median OR Frozen > median OR Delicassen > median,228,False
+353,3,Grocery <= median OR Frozen > median OR Region = Lisbon,196,False
+354,3,Grocery <= median OR Frozen > median OR Region = Oporto,201,False
+355,3,Grocery <= median OR Frozen > median OR Region = Other,241,False
+356,3,Grocery <= median OR Detergents_Paper <= median OR Delicassen <= median,197,True
+357,3,Grocery <= median OR Detergents_Paper <= median OR Delicassen > median,223,True
+358,3,Grocery <= median OR Detergents_Paper <= median OR Region = Lisbon,171,True
+359,3,Grocery <= median OR Detergents_Paper <= median OR Region = Oporto,171,True
+360,3,Grocery <= median OR Detergents_Paper <= median OR Region = Other,234,False
+361,3,Grocery <= median OR Detergents_Paper > median OR Delicassen <= median,248,False
+362,3,Grocery <= median OR Detergents_Paper > median OR Delicassen > median,256,False
+363,3,Grocery <= median OR Detergents_Paper > median OR Region = Lisbon,246,False
+364,3,Grocery <= median OR Detergents_Paper > median OR Region = Oporto,244,False
+365,3,Grocery <= median OR Detergents_Paper > median OR Region = Other,254,False
+366,3,Grocery <= median OR Delicassen <= median OR Region = Lisbon,193,False
+367,3,Grocery <= median OR Delicassen <= median OR Region = Oporto,192,False
+368,3,Grocery <= median OR Delicassen <= median OR Region = Other,241,False
+369,3,Grocery <= median OR Delicassen > median OR Region = Lisbon,224,False
+370,3,Grocery <= median OR Delicassen > median OR Region = Oporto,223,False
+371,3,Grocery <= median OR Delicassen > median OR Region = Other,247,False
+372,3,Grocery <= median OR Region = Lisbon OR Region = Oporto,172,False
+373,3,Grocery <= median OR Region = Lisbon OR Region = Other,245,False
+374,3,Grocery <= median OR Region = Oporto OR Region = Other,243,False
+375,3,Grocery > median OR Frozen <= median OR Detergents_Paper <= median,251,False
+376,3,Grocery > median OR Frozen <= median OR Detergents_Paper > median,200,False
+377,3,Grocery > median OR Frozen <= median OR Delicassen <= median,232,False
+378,3,Grocery > median OR Frozen <= median OR Delicassen > median,219,False
+379,3,Grocery > median OR Frozen <= median OR Region = Lisbon,200,False
+380,3,Grocery > median OR Frozen <= median OR Region = Oporto,193,False
+381,3,Grocery > median OR Frozen <= median OR Region = Other,245,False
+382,3,Grocery > median OR Frozen > median OR Detergents_Paper > median,220,False
+383,3,Grocery > median OR Frozen > median OR Delicassen <= median,247,False
+384,3,Grocery > median OR Frozen > median OR Delicassen > median,226,False
+385,3,Grocery > median OR Frozen > median OR Region = Lisbon,215,False
+386,3,Grocery > median OR Frozen > median OR Region = Oporto,214,False
+387,3,Grocery > median OR Detergents_Paper <= median OR Delicassen > median,252,False
+388,3,Grocery > median OR Detergents_Paper <= median OR Region = Lisbon,243,False
+389,3,Grocery > median OR Detergents_Paper <= median OR Region = Oporto,241,False
+390,3,Grocery > median OR Detergents_Paper > median OR Delicassen <= median,227,False
+391,3,Grocery > median OR Detergents_Paper > median OR Delicassen > median,193,False
+392,3,Grocery > median OR Detergents_Paper > median OR Region = Lisbon,172,False
+393,3,Grocery > median OR Detergents_Paper > median OR Region = Oporto,166,False
+394,3,Grocery > median OR Detergents_Paper > median OR Region = Other,238,False
+395,3,Grocery > median OR Delicassen <= median OR Region = Lisbon,222,False
+396,3,Grocery > median OR Delicassen <= median OR Region = Oporto,217,False
+397,3,Grocery > median OR Delicassen <= median OR Region = Other,255,False
+398,3,Grocery > median OR Delicassen > median OR Region = Lisbon,193,False
+399,3,Grocery > median OR Delicassen > median OR Region = Oporto,190,False
+400,3,Grocery > median OR Delicassen > median OR Region = Other,243,False
+401,3,Grocery > median OR Region = Lisbon OR Region = Oporto,162,False
+402,3,Grocery > median OR Region = Lisbon OR Region = Other,253,False
+403,3,Grocery > median OR Region = Oporto OR Region = Other,245,False
+404,3,Frozen <= median OR Detergents_Paper <= median OR Delicassen <= median,227,False
+405,3,Frozen <= median OR Detergents_Paper <= median OR Delicassen > median,250,False
+406,3,Frozen <= median OR Detergents_Paper <= median OR Region = Lisbon,223,False
+407,3,Frozen <= median OR Detergents_Paper <= median OR Region = Oporto,216,False
+408,3,Frozen <= median OR Detergents_Paper <= median OR Region = Other,251,False
+409,3,Frozen <= median OR Detergents_Paper > median OR Delicassen <= median,227,False
+410,3,Frozen <= median OR Detergents_Paper > median OR Delicassen > median,220,False
+411,3,Frozen <= median OR Detergents_Paper > median OR Region = Lisbon,198,False
+412,3,Frozen <= median OR Detergents_Paper > median OR Region = Oporto,191,False
+413,3,Frozen <= median OR Detergents_Paper > median OR Region = Other,241,False
+414,3,Frozen <= median OR Delicassen <= median OR Region = Lisbon,204,False
+415,3,Frozen <= median OR Delicassen <= median OR Region = Oporto,195,False
+416,3,Frozen <= median OR Delicassen <= median OR Region = Other,245,False
+417,3,Frozen <= median OR Delicassen > median OR Region = Lisbon,217,False
+418,3,Frozen <= median OR Delicassen > median OR Region = Oporto,212,False
+419,3,Frozen <= median OR Delicassen > median OR Region = Other,247,False
+420,3,Frozen <= median OR Region = Lisbon OR Region = Oporto,168,False
+421,3,Frozen <= median OR Region = Lisbon OR Region = Other,253,False
+422,3,Frozen <= median OR Region = Oporto OR Region = Other,239,False
+423,3,Frozen > median OR Detergents_Paper <= median OR Delicassen <= median,222,False
+424,3,Frozen > median OR Detergents_Paper <= median OR Delicassen > median,225,False
+425,3,Frozen > median OR Detergents_Paper <= median OR Region = Lisbon,191,False
+426,3,Frozen > median OR Detergents_Paper <= median OR Region = Oporto,196,False
+427,3,Frozen > median OR Detergents_Paper > median OR Delicassen <= median,248,False
+428,3,Frozen > median OR Detergents_Paper > median OR Delicassen > median,229,False
+429,3,Frozen > median OR Detergents_Paper > median OR Region = Lisbon,220,False
+430,3,Frozen > median OR Detergents_Paper > median OR Region = Oporto,219,False
+431,3,Frozen > median OR Detergents_Paper > median OR Region = Other,251,False
+432,3,Frozen > median OR Delicassen <= median OR Region = Lisbon,211,False
+433,3,Frozen > median OR Delicassen <= median OR Region = Oporto,214,False
+434,3,Frozen > median OR Delicassen <= median OR Region = Other,251,False
+435,3,Frozen > median OR Delicassen > median OR Region = Lisbon,200,False
+436,3,Frozen > median OR Delicassen > median OR Region = Oporto,201,False
+437,3,Frozen > median OR Delicassen > median OR Region = Other,243,False
+438,3,Frozen > median OR Region = Lisbon OR Region = Oporto,166,False
+439,3,Frozen > median OR Region = Lisbon OR Region = Other,245,False
+440,3,Frozen > median OR Region = Oporto OR Region = Other,249,False
+441,3,Detergents_Paper <= median OR Delicassen <= median OR Region = Lisbon,194,False
+442,3,Detergents_Paper <= median OR Delicassen <= median OR Region = Oporto,193,False
+443,3,Detergents_Paper <= median OR Delicassen <= median OR Region = Other,247,False
+444,3,Detergents_Paper <= median OR Delicassen > median OR Region = Lisbon,220,False
+445,3,Detergents_Paper <= median OR Delicassen > median OR Region = Oporto,219,False
+446,3,Detergents_Paper <= median OR Delicassen > median OR Region = Other,247,False
+447,3,Detergents_Paper <= median OR Region = Lisbon OR Region = Oporto,166,False
+448,3,Detergents_Paper <= median OR Region = Lisbon OR Region = Other,248,False
+449,3,Detergents_Paper <= median OR Region = Oporto OR Region = Other,246,False
+450,3,Detergents_Paper > median OR Delicassen <= median OR Region = Lisbon,221,False
+451,3,Detergents_Paper > median OR Delicassen <= median OR Region = Oporto,216,False
+452,3,Detergents_Paper > median OR Delicassen <= median OR Region = Other,249,False
+453,3,Detergents_Paper > median OR Delicassen > median OR Region = Lisbon,197,False
+454,3,Detergents_Paper > median OR Delicassen > median OR Region = Oporto,194,False
+455,3,Detergents_Paper > median OR Delicassen > median OR Region = Other,243,False
+456,3,Detergents_Paper > median OR Region = Lisbon OR Region = Oporto,168,False
+457,3,Detergents_Paper > median OR Region = Lisbon OR Region = Other,250,False
+458,3,Detergents_Paper > median OR Region = Oporto OR Region = Other,242,False
+459,3,Delicassen <= median OR Region = Lisbon OR Region = Oporto,164,False
+460,3,Delicassen <= median OR Region = Lisbon OR Region = Other,251,False
+461,3,Delicassen <= median OR Region = Oporto OR Region = Other,245,False
+462,3,Delicassen > median OR Region = Lisbon OR Region = Oporto,170,False
+463,3,Delicassen > median OR Region = Lisbon OR Region = Other,247,False
+464,3,Delicassen > median OR Region = Oporto OR Region = Other,243,False

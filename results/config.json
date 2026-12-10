@@ -1,0 +1,33 @@
+{
+  "target": "Channel",
+  "positive_class": "Retail",
+  "primary_metric": "F1_Retail",
+  "seeds": [
+    42,
+    17,
+    2026
+  ],
+  "test_size": 0.2,
+  "validation_size_of_remaining": 0.25,
+  "quantile": 0.5,
+  "k": 3,
+  "min_support": 0.05,
+  "N": [
+    4,
+    10,
+    20,
+    30
+  ],
+  "reference_N": 10,
+  "optimizer": "Adam",
+  "lr": 0.01,
+  "weight_decay": 0.001,
+  "max_epochs": 1500,
+  "patience": 150,
+  "validation_every": 10,
+  "decision_threshold": 0.5,
+  "activation": "sigmoid(4*z)",
+  "initialization": "Условные вероятности",
+  "architecture": "Сеть на выбранных дизъюнктивных понятиях",
+  "modification": "Прямые связи от входных признаков к классам"
+}

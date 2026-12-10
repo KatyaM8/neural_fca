@@ -1,0 +1,82 @@
+[
+  {
+    "row_id": 309,
+    "tree_prediction": "Retail",
+    "tree_path": [
+      {
+        "attribute": "Detergents_Paper_high",
+        "value": 1,
+        "check": ">",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Grocery_mid",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Region = Lisbon",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      }
+    ],
+    "logistic_prediction": "Retail",
+    "logistic_intercept": -1.9267764066756203,
+    "logistic_terms": [
+      {
+        "attribute": "Detergents_Paper_high",
+        "contribution": 1.7146761963022639
+      },
+      {
+        "attribute": "Grocery_high",
+        "contribution": 1.2628629902896324
+      },
+      {
+        "attribute": "Milk_high",
+        "contribution": 0.922407156704276
+      }
+    ]
+  },
+  {
+    "row_id": 281,
+    "tree_prediction": "HoReCa",
+    "tree_path": [
+      {
+        "attribute": "Detergents_Paper_high",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Milk_high",
+        "value": 1,
+        "check": ">",
+        "threshold": 0.5
+      },
+      {
+        "attribute": "Frozen_low",
+        "value": 0,
+        "check": "≤",
+        "threshold": 0.5
+      }
+    ],
+    "logistic_prediction": "HoReCa",
+    "logistic_intercept": -1.9267764066756203,
+    "logistic_terms": [
+      {
+        "attribute": "Milk_high",
+        "contribution": 0.922407156704276
+      },
+      {
+        "attribute": "Region = Other",
+        "contribution": 0.32367671463864195
+      },
+      {
+        "attribute": "Frozen_mid",
+        "contribution": 0.30037751698567805
+      }
+    ]
+  }
+]
